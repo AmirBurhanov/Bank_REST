@@ -1,0 +1,26 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-insert-test-users
+      author: system
+      changes:
+        - insert:
+            tableName: users
+            columns:
+              - column: {name: email, value: admin@bankcards.com}
+              - column: {name: password, value: $2a$10$X8zL2vQ7sS6hJkLmNpQrOeT7wV5xY8zA1B3C4D5E6F7G8H9I0J1K2L3M4N5O6P7Q}
+              - column: {name: first_name, value: Admin}
+              - column: {name: last_name, value: System}
+              - column: {name: phone, value: +79990000000}
+              - column: {name: role, value: ADMIN}
+              - column: {name: created_at, value: now()}
+
+        - insert:
+            tableName: users
+            columns:
+              - column: {name: email, value: user@bankcards.com}
+              - column: {name: password, value: $2a$10$X8zL2vQ7sS6hJkLmNpQrOeT7wV5xY8zA1B3C4D5E6F7G8H9I0J1K2L3M4N5O6P7Q}
+              - column: {name: first_name, value: John}
+              - column: {name: last_name, value: Doe}
+              - column: {name: phone, value: +79991111111}
+              - column: {name: role, value: USER}
+              - column: {name: created_at, value: now()}

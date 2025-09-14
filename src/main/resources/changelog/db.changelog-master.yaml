@@ -1,0 +1,5 @@
+databaseChangeLog:
+  - include:
+      file: v1.0/001-initial-schema.yaml
+  - include:
+      file: v1.0/002-test-data.yaml
